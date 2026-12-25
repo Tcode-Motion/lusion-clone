@@ -6,7 +6,7 @@
 
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=C084FC&center=true&vCenter=true&width=800&lines=✦+Enhanced+Clone+of+the+Award-Winning+Lusion.co;🎨+Three.js+%2B+WebGL+%2B+GLSL+Shaders;🟣+Custom+Purple+Accent+Scheme+%28%237c3aed%29;🖱️+Spring-Eased+Custom+Cursor+%2B+Trails;🎬+SPA+Routing+%2B+Canvas+Page+Transitions;🎧+Audio+System+%2B+Scroll+Navigation;📐+15+Project+Pages+%2B+Depth-Mapped+Hovers)](https://git.io/typing-svg)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&pause=1000&color=C084FC&center=true&vCenter=true&width=800&lines=✦+Enhanced+Clone+of+the+Award-Winning+Lusion.co;🎨+Three.js+%2B+WebGL+%2B+GLSL+Shaders;🟣+Custom+Purple+Accent+Scheme+%28%237c3aed%29;🖱️+Spring-Eased+Custom+Cursor+%2B+Trailing+Ring;🎬+SPA+Routing+%2B+Canvas+Page+Transitions;🎧+Audio+System+%2B+Scroll+Navigation;📐+15+Project+Pages+%2B+Depth-Mapped+Hovers)](https://git.io/typing-svg)
 
 </div>
 
@@ -24,7 +24,7 @@
 <div align="center">
 
 [![Author](https://img.shields.io/badge/Author-Tcode--Motion-7c3aed?style=for-the-badge&logo=github)](https://github.com/Tcode-Motion)
-[![License](https://img.shields.io/badge/License-Educational-blue?style=for-the-badge)](https://github.com/Tcode-Motion/lusion-clone)
+[![License](https://img.shields.io/badge/License-None%20%7C%20Educational%20study%20only-blue?style=for-the-badge)](https://github.com/Tcode-Motion/lusion-clone#-disclaimer)
 [![Original](https://img.shields.io/badge/🌐_Original-lusion.co-7c3aed?style=for-the-badge)](https://lusion.co)
 [![Star](https://img.shields.io/github/stars/Tcode-Motion/lusion-clone?style=for-the-badge&color=yellow)](https://github.com/Tcode-Motion/lusion-clone/stargazers)
 
@@ -193,11 +193,8 @@ cd lusion-clone
 # Navigate into the project folder first
 cd lusion-clone
 
-# Python 3 (most common)
+# Python 3
 python -m http.server 8000
-
-# Python 2 (legacy)
-python -m SimpleHTTPServer 8000
 ```
 
 Then open **http://localhost:8000** in your browser. 🎉
@@ -239,16 +236,20 @@ Open **http://localhost:8000**
 
 ---
 
-### Method 5 — 🪟 Windows One-Click (Batch Script)
+### Method 5 - Windows One-Click (Batch Script)
 
-A `start_server.cmd` file is included in the repo root. Just **double-click** it — it starts a Python server and opens your browser automatically.
+A `start_server.cmd` file is included in the repo root. Double-click it to start a Python server on port 8000, then open **http://localhost:8000** in your browser yourself. The script does not open the browser for you.
 
 ```bat
 :: What start_server.cmd does internally:
-cd /d "%~dp0"
-start http://localhost:8000
-py -m http.server 8000
+@echo off
+echo Starting local server for Lusion Clone...
+echo Open http://localhost:8000 in your browser.
+python -m http.server 8000
+pause
 ```
+
+If `python` is not recognised on your Windows install, use Method 1 with `py -m http.server 8000` instead.
 
 ---
 
@@ -333,50 +334,61 @@ Live at: `https://tcode-motion.github.io/lusion-clone/`
 
 ```
 lusion-clone/
-│
-├── index.html                  # 🏠 Home page
-├── about.html                  # 👥 About page
-├── projects.html               # 📋 Projects listing
-│
-├── projects/                   # 📂 15 individual project pages
-│   ├── devin_ai.html
-│   ├── porsche_dream_machine.html
-│   ├── synthetic_human.html
-│   ├── spatial_fusion.html
-│   ├── spaace.html
-│   ├── ddd_2024.html
-│   ├── choo_choo_world.html
-│   ├── soda_experience.html
-│   ├── worldcoin.html
-│   ├── zero_tech.html
-│   ├── lusion_labs.html
-│   ├── infinite_passerella.html
-│   ├── maxmara_bearings_gifts.html
-│   ├── my_little_story_book.html
-│   └── the_turn_of_the_screw.html
-│
-├── patch.js                    # 🩹 Loading, routing & menu fixes
-├── custom.css                  # 🎨 Purple accent & visual enhancements
-├── custom.js                   # 🖱️ Custom cursor & scroll animations
-├── start_server.cmd            # 🪟 Windows one-click local server
-│
-├── _astro/
-│   ├── about.e7252178.css      # 📄 Original compiled styles
-│   └── hoisted.81170750.js     # ⚙️ Main Three.js app bundle (patched)
-│
-├── assets/
-│   ├── fonts/                  # 🔤 Aeonik font family
-│   ├── meta/                   # 🏷️ Favicons, social sharing images
-│   ├── models/                 # 🧊 3D model files (.glb, .buf)
-│   ├── projects/               # 🖼️ Project images & WebP depth maps
-│   ├── textures/               # 🎨 3D scene textures
-│   └── team/                   # 👤 Team member photos
-│
-├── home.webp                   # 🖼️ Homepage hero image
-├── home_depth.webp             # 🗺️ Depth map for 3D hover parallax
-├── sitemap-index.xml           # 🗺️ Sitemap for SEO
-├── robots.txt                  # 🤖 Search engine directives
-└── README.md
+|
+|-- index.html                  # Home page
+|-- about.html                  # About page
+|-- projects.html               # Projects listing
+|
+|-- projects/                   # 15 individual project pages
+|   |-- devin_ai.html
+|   |-- porsche_dream_machine.html
+|   |-- synthetic_human.html
+|   |-- spatial_fusion.html
+|   |-- spaace.html
+|   |-- ddd_2024.html
+|   |-- choo_choo_world.html
+|   |-- soda_experience.html
+|   |-- worldcoin.html
+|   |-- zero_tech.html
+|   |-- lusion_labs.html
+|   |-- infinite_passerella.html
+|   |-- maxmara_bearings_gifts.html
+|   |-- my_little_story_book.html
+|   `-- the_turn_of_the_screw.html
+|
+|-- patch.js                    # Loading, routing and menu fixes
+|-- custom.css                  # Purple accent and visual enhancements
+|-- custom.js                   # Custom cursor and scroll animations
+|-- start_server.cmd            # Windows local server (open the browser yourself)
+|
+|-- _astro/
+|   |-- about.e7252178.css      # Original compiled styles
+|   `-- hoisted.81170750.js     # Main Three.js app bundle (patched)
+|
+|-- assets/
+|   |-- audios/                 # Hover, click, page and cinematic sounds
+|   |-- fonts/                  # Aeonik font family
+|   |-- images/                 # Cards, icons and logo images
+|   |-- meta/                   # Favicons, social sharing images
+|   |-- models/                 # 3D model files (.glb, .buf)
+|   |-- projects/               # Project images and WebP depth maps
+|   |-- textures/               # 3D scene textures
+|   `-- team/                   # Team member photos
+|
+|-- home.webp                   # Homepage hero image
+|-- home_depth.webp             # Currently an identical copy of home.webp,
+|                               # not a real depth map yet
+|-- sitemap-index.xml           # Sitemap index (see Deployment note)
+|-- robots.txt                  # Search engine directives
+|-- .gitignore
+|-- .nojekyll                   # GitHub Pages: serve files as-is
+|
+|-- check_about_assets.py       # Maintenance check, not needed to run
+|-- check_models.py             # Maintenance check, not needed to run
+|-- check_urls.py               # Maintenance check, not needed to run
+|-- patch_project.py            # Maintenance check, not needed to run
+|-- test_audio_download.py      # Maintenance check, not needed to run
+`-- README.md
 ```
 
 ---
@@ -495,8 +507,8 @@ A: This happens when you open the file directly (`file://`). Always use a local 
 **Q: The preloader gets stuck.**
 A: `patch.js` includes an 8-second timeout that forces the site to reveal itself. If it's consistently stuck, check the browser console for asset loading errors.
 
-**Q: Can I use this for my own portfolio?**
-A: Yes! This is open for educational use. Please keep the disclaimer and credit the original [Lusion studio](https://lusion.co).
+**Q: Can I use this for my own portfolio or a commercial site?**
+A: No. This repo is a study clone for learning how the original was built. The original design, branding, images, models and other creative assets belong to [Lusion](https://lusion.co), and no licence to reuse them is granted here. Study the techniques, then build your own original work.
 
 ---
 
